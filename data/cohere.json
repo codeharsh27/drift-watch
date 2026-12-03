@@ -328,14 +328,6 @@
   },
   "history": [
     {
-      "timestamp": "2026-10-29T17:48:49.766457+00:00",
-      "removed": [],
-      "added": [],
-      "type_changed": [],
-      "has_drift": false,
-      "drift_score": 0
-    },
-    {
       "timestamp": "2026-10-29T23:42:59.383650+00:00",
       "removed": [],
       "added": [],
@@ -1121,6 +1113,14 @@
     },
     {
       "timestamp": "2026-12-02T13:24:30.275628+00:00",
+      "removed": [],
+      "added": [],
+      "type_changed": [],
+      "has_drift": false,
+      "drift_score": 0
+    },
+    {
+      "timestamp": "2026-12-03T17:40:41.403917+00:00",
       "removed": [],
       "added": [],
       "type_changed": [],
