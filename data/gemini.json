@@ -859,14 +859,6 @@
   },
   "history": [
     {
-      "timestamp": "2026-10-30T03:41:18.168038+00:00",
-      "removed": [],
-      "added": [],
-      "type_changed": [],
-      "has_drift": false,
-      "drift_score": 0
-    },
-    {
       "timestamp": "2026-10-30T10:36:53.040934+00:00",
       "removed": [],
       "added": [],
@@ -1668,6 +1660,22 @@
     },
     {
       "timestamp": "2026-12-04T10:03:11.747334+00:00",
+      "removed": [
+        {
+          "field": "models[0].thinking",
+          "was_type": "bool",
+          "before_value": "True",
+          "after_value": "null",
+          "severity": "critical"
+        }
+      ],
+      "added": [],
+      "type_changed": [],
+      "has_drift": true,
+      "drift_score": 6
+    },
+    {
+      "timestamp": "2026-12-04T20:07:25.326528+00:00",
       "removed": [
         {
           "field": "models[0].thinking",
